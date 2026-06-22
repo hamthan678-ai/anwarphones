@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Repairs — ANWAR AL BHARAIN PHONES</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="modules.css" />
+</head>
+<body>
+
+  <div class="overlay"></div>
+
+  <header class="navbar">
+    <div class="nav-left">
+      <img src="anwartech log.png" alt="Logo" class="nav-logo" />
+      <div class="nav-brand">
+        <h1>ANWAR AL BHARAIN PHONES</h1>
+        <span>Repairs Module</span>
+      </div>
+    </div>
+    <div class="nav-right">
+      <a href="dashboard.php" class="back-btn">← Dashboard</a>
+      <a href="index.html" class="logout-btn">Logout</a>
+    </div>
+  </header>
+
+  <main class="main-content">
+
+    <div class="page-header">
+      <div>
+        <h2>🔧 Repairs</h2>
+        <p>Manage phone repair work orders and technician tasks</p>
+      </div>
+      <div class="header-actions">
+        <button class="btn btn-secondary">📥 Export</button>
+        <a href="repair_form.php" class="btn btn-primary">+ New Repair</a>
+      </div>
+    </div>
+
+    <div class="stats-row">
+      <div class="stat-box orange">
+        <div class="label">Open Repairs</div>
+        <div class="value">24</div>
+        <div class="change">↑ 3 today</div>
+      </div>
+      <div class="stat-box blue">
+        <div class="label">In Progress</div>
+        <div class="value">8</div>
+      </div>
+      <div class="stat-box green">
+        <div class="label">Completed Today</div>
+        <div class="value">5</div>
+      </div>
+      <div class="stat-box red">
+        <div class="label">Overdue</div>
+        <div class="value">2</div>
+      </div>
+    </div>
+
+    <div class="filters-bar">
+      <input type="text" placeholder="Search repair ID, customer, device..." />
+      <select>
+        <option>All Status</option>
+        <option>Pending</option>
+        <option>In Progress</option>
+        <option>Completed</option>
+      </select>
+      <select>
+        <option>All Technicians</option>
+        <option>Ahmed</option>
+        <option>Mohammed</option>
+        <option>Ali</option>
+      </select>
+    </div>
+
+    <div class="table-card">
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Repair ID</th>
+              <th>Customer</th>
+              <th>Device</th>
+              <th>Issue</th>
+              <th>Technician</th>
+              <th>Status</th>
+              <th>Date</th>
+              <th>Actions</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>#R-1042</strong></td>
+              <td>Khalid Hassan</td>
+              <td>iPhone 14 Pro</td>
+              <td>Screen replacement</td>
+              <td>Ahmed</td>
+              <td><span class="badge badge-progress">In Progress</span></td>
+              <td>13 Jun 2026</td>
+              <td>
+                <button class="action-btn">View</button>
+                <button class="action-btn">Edit</button>
+              </td>
+            </tr>
+            <tr>
+              <td><strong>#R-1041</strong></td>
+              <td>Fatima Ali</td>
+              <td>Samsung S24 Ultra</td>
+              <td>Battery issue</td>
+              <td>Mohammed</td>
+              <td><span class="badge badge-pending">Pending</span></td>
+              <td>13 Jun 2026</td>
+              <td>
+                <button class="action-btn">View</button>
+                <button class="action-btn">Edit</button>
+              </td>
+            </tr>
+            <tr>
+              <td><strong>#R-1040</strong></td>
+              <td>Omar Yusuf</td>
+              <td>iPhone 13</td>
+              <td>Charging port repair</td>
+              <td>Ali</td>
+              <td><span class="badge badge-done">Completed</span></td>
+              <td>12 Jun 2026</td>
+              <td>
+                <button class="action-btn">View</button>
+                <button class="action-btn">Edit</button>
+              </td>
+            </tr>
+            <tr>
+              <td><strong>#R-1039</strong></td>
+              <td>Sara Ahmed</td>
+              <td>Huawei P60</td>
+              <td>Camera not working</td>
+              <td>Ahmed</td>
+              <td><span class="badge badge-progress">In Progress</span></td>
+              <td>12 Jun 2026</td>
+              <td>
+                <button class="action-btn">View</button>
+                <button class="action-btn">Edit</button>
+              </td>
+            </tr>
+            <tr>
+              <td><strong>#R-1038</strong></td>
+              <td>Hamad Saleh</td>
+              <td>Samsung A54</td>
+              <td>Water damage</td>
+              <td>Mohammed</td>
+              <td><span class="badge badge-pending">Pending</span></td>
+              <td>11 Jun 2026</td>
+              <td>
+                <button class="action-btn">View</button>
+                <button class="action-btn">Edit</button>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+  </main>
+
+  <footer class="footer">© 2026 Anwar Al Bharain Phones. All rights reserved.</footer>
+
+</body>
+</html>

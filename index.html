@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ANWAR AL BHARAIN PHONES — Login</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="overlay"></div>
+
+  <div class="container">
+
+    <!-- LEFT BRAND SECTION (NO LOGO) -->
+    <div class="left">
+      <div class="brand-badge">Phone Service & Maintenance Experts</div>
+
+      <h1>
+        ANWAR AL BHARAIN
+        <span>PHONES</span>
+      </h1>
+
+      <p>Technician Stock & Sales Maintenance Tracking System</p>
+
+      <ul class="features">
+        <li>📱 Track phone repairs & stock</li>
+        <li>🔧 Manage technician work orders</li>
+        <li>📊 Monitor sales & maintenance reports</li>
+      </ul>
+    </div>
+
+    <!-- LOGIN CARD -->
+    <div class="login-card">
+
+      <div class="logo">
+        <img src="anwartech log.png" alt="Anwar Al Bharain Phones Logo" />
+      </div>
+
+      <h2 class="card-title">Technician Maintenance</h2>
+      <span class="status">● System Online</span>
+
+      <h1 class="welcome">Welcome Back</h1>
+      <p class="subtitle">Sign in to continue to your dashboard</p>
+
+      <div id="errorMsg" class="error-msg"></div>
+
+     <form action="login.php" method="POST">
+
+        <div class="input-group">
+          <label for="email">Work Email</label>
+          <div class="input-wrap">
+            <span class="input-icon">✉</span>
+            <input
+              type="email"
+              id="email"
+              name="email"
+              placeholder="name@anwaralbharain.com"
+              required
+              autocomplete="username"
+            />
+          </div>
+        </div>
+
+        <div class="input-group">
+          <label for="password">Password</label>
+          <div class="input-wrap">
+            <span class="input-icon">🔒</span>
+            <input
+              type="password"
+              id="password"
+              name="password"
+              placeholder="Enter your password"
+              required
+              autocomplete="current-password"
+            />
+            <button type="button" class="toggle-password" id="togglePassword">Show</button>
+          </div>
+        </div>
+
+        <div class="options">
+          <label class="remember">
+            <input type="checkbox" id="remember" />
+            Remember Me
+          </label>
+          <a href="#">Forgot Password?</a>
+        </div>
+
+        <button type="submit" id="submitBtn">Sign In</button>
+      </form>
+
+      <p class="footer-text">© 2026 Anwar Al Bharain Phones. All rights reserved.</p>
+    </div>
+
+  </div>
+
+ 
+
+</body>
+</html>

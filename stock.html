@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Stock — ANWAR AL BHARAIN PHONES</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="modules.css" />
+</head>
+<body>
+
+  <div class="overlay"></div>
+
+  <header class="navbar">
+    <div class="nav-left">
+      <img src="anwartech log.png" alt="Logo" class="nav-logo" />
+      <div class="nav-brand">
+        <h1>ANWAR AL BHARAIN PHONES</h1>
+        <span>Stock Module</span>
+      </div>
+    </div>
+    <div class="nav-right">
+      <a href="dashboard.php" class="back-btn">← Dashboard</a>
+      <a href="index.html" class="logout-btn">Logout</a>
+    </div>
+  </header>
+
+  <main class="main-content">
+
+    <div class="page-header">
+      <div>
+        <h2>📦 Stock & Inventory</h2>
+        <p>Track spare parts, accessories and phone stock levels</p>
+      </div>
+      <div class="header-actions">
+        <button class="btn btn-secondary">📥 Export</button>
+        <button class="btn btn-primary">+ Add Item</button>
+      </div>
+    </div>
+
+    <div class="stats-row">
+      <div class="stat-box blue">
+        <div class="label">Total Items</div>
+        <div class="value">156</div>
+      </div>
+      <div class="stat-box green">
+        <div class="label">In Stock</div>
+        <div class="value">142</div>
+      </div>
+      <div class="stat-box red">
+        <div class="label">Low Stock</div>
+        <div class="value">8</div>
+        <div class="change" style="color:#fca5a5">Needs reorder</div>
+      </div>
+      <div class="stat-box orange">
+        <div class="label">Stock Value</div>
+        <div class="value">BD 12.4K</div>
+      </div>
+    </div>
+
+    <div class="filters-bar">
+      <input type="text" placeholder="Search item name, SKU, category..." />
+      <select>
+        <option>All Categories</option>
+        <option>Screens</option>
+        <option>Batteries</option>
+        <option>Chargers</option>
+        <option>Cases</option>
+        <option>Phones</option>
+      </select>
+      <select>
+        <option>All Status</option>
+        <option>In Stock</option>
+        <option>Low Stock</option>
+        <option>Out of Stock</option>
+      </select>
+    </div>
+
+    <div class="table-card">
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>SKU</th>
+              <th>Item Name</th>
+              <th>Category</th>
+              <th>Quantity</th>
+              <th>Min Level</th>
+              <th>Unit Price</th>
+              <th>Status</th>
+              <th>Actions</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>SCR-IP14</strong></td>
+              <td>iPhone 14 Screen</td>
+              <td>Screens</td>
+              <td>25</td>
+              <td>5</td>
+              <td>BD 45.000</td>
+              <td><span class="badge badge-ok">In Stock</span></td>
+              <td>
+                <button class="action-btn">View</button>
+                <button class="action-btn">Edit</button>
+              </td>
+            </tr>
+            <tr>
+              <td><strong>BAT-SA54</strong></td>
+              <td>Samsung A54 Battery</td>
+              <td>Batteries</td>
+              <td>3</td>
+              <td>5</td>
+              <td>BD 12.000</td>
+              <td><span class="badge badge-low">Low Stock</span></td>
+              <td>
+                <button class="action-btn">View</button>
+                <button class="action-btn">Edit</button>
+              </td>
+            </tr>
+            <tr>
+              <td><strong>CHG-TC20</strong></td>
+              <td>Type-C Fast Charger</td>
+              <td>Chargers</td>
+              <td>48</td>
+              <td>10</td>
+              <td>BD 8.500</td>
+              <td><span class="badge badge-ok">In Stock</span></td>
+              <td>
+                <button class="action-btn">View</button>
+                <button class="action-btn">Edit</button>
+              </td>
+            </tr>
+            <tr>
+              <td><strong>CSE-IP15</strong></td>
+              <td>iPhone 15 Silicone Case</td>
+              <td>Cases</td>
+              <td>62</td>
+              <td>15</td>
+              <td>BD 6.000</td>
+              <td><span class="badge badge-ok">In Stock</span></td>
+              <td>
+                <button class="action-btn">View</button>
+                <button class="action-btn">Edit</button>
+              </td>
+            </tr>
+            <tr>
+              <td><strong>PHN-S24</strong></td>
+              <td>Samsung S24 (128GB)</td>
+              <td>Phones</td>
+              <td>2</td>
+              <td>3</td>
+              <td>BD 320.000</td>
+              <td><span class="badge badge-low">Low Stock</span></td>
+              <td>
+                <button class="action-btn">View</button>
+                <button class="action-btn">Edit</button>
+              </td>
+            </tr>
+            <tr>
+              <td><strong>SCR-IP13</strong></td>
+              <td>iPhone 13 Screen</td>
+              <td>Screens</td>
+              <td>18</td>
+              <td>5</td>
+              <td>BD 38.000</td>
+              <td><span class="badge badge-ok">In Stock</span></td>
+              <td>
+                <button class="action-btn">View</button>
+                <button class="action-btn">Edit</button>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+  </main>
+
+  <footer class="footer">© 2026 Anwar Al Bharain Phones. All rights reserved.</footer>
+
+</body>
+</html>

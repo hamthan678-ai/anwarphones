@@ -1,0 +1,25 @@
+ADVANCED REPAIRS MODULE
+
+1. ZIP extract செய்து எல்லா files-ஐ:
+   C:\xampp\htdocs\anwarphones
+   folder-க்கு Copy + Replace செய்யவும்.
+
+2. Browser-ல் இந்த setup page-ஐ ஒருமுறை திறக்கவும்:
+   http://localhost/anwarphones/setup_repairs_advanced.php
+
+3. பின்னர் Repairs திறக்கவும்:
+   http://localhost/anwarphones/repairs.php
+
+புதிய வசதிகள்:
+- Clickable Pending, In Progress, Completed, Agent, Call Back,
+  Don't Want, Store Devices status cards
+- அனைத்து branches filter
+- Customer Mobile மற்றும் Mobile 2
+- Brand, Model, Agent, Status, Date, Month, Year filters
+- Fixed By, Bill Created, Warranty filters
+- Price field
+- புதிய அழகான Add/Edit/View pages
+
+முக்கியம்:
+create_repairs_table.sql-ஐ phpMyAdmin-ல் run செய்ய வேண்டாம்.
+பழைய data பாதுகாப்பாக இருக்க setup_repairs_advanced.php மட்டும் open செய்யவும்.

@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sales — ANWAR AL BHARAIN PHONES</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="modules.css" />
+</head>
+<body>
+
+  <div class="overlay"></div>
+
+  <header class="navbar">
+    <div class="nav-left">
+      <img src="anwartech log.png" alt="Logo" class="nav-logo" />
+      <div class="nav-brand">
+        <h1>ANWAR AL BHARAIN PHONES</h1>
+        <span>Sales Module</span>
+      </div>
+    </div>
+    <div class="nav-right">
+      <a href="dashboard.php" class="back-btn">← Dashboard</a>
+      <a href="index.html" class="logout-btn">Logout</a>
+    </div>
+  </header>
+
+  <main class="main-content">
+
+    <div class="page-header">
+      <div>
+        <h2>💰 Sales</h2>
+        <p>Track sales orders, invoices and daily revenue</p>
+      </div>
+      <div class="header-actions">
+        <button class="btn btn-secondary">📥 Export</button>
+        <button class="btn btn-primary">+ New Sale</button>
+      </div>
+    </div>
+
+    <div class="stats-row">
+      <div class="stat-box green">
+        <div class="label">Today's Sales</div>
+        <div class="value">BD 842</div>
+        <div class="change">↑ 12 orders</div>
+      </div>
+      <div class="stat-box orange">
+        <div class="label">This Month</div>
+        <div class="value">BD 18.5K</div>
+      </div>
+      <div class="stat-box blue">
+        <div class="label">Total Orders</div>
+        <div class="value">324</div>
+      </div>
+      <div class="stat-box red">
+        <div class="label">Unpaid</div>
+        <div class="value">BD 210</div>
+      </div>
+    </div>
+
+    <div class="filters-bar">
+      <input type="text" placeholder="Search invoice, customer, item..." />
+      <select>
+        <option>All Payment Status</option>
+        <option>Paid</option>
+        <option>Unpaid</option>
+        <option>Partial</option>
+      </select>
+      <select>
+        <option>Today</option>
+        <option>This Week</option>
+        <option>This Month</option>
+        <option>All Time</option>
+      </select>
+    </div>
+
+    <div class="table-card">
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Invoice</th>
+              <th>Customer</th>
+              <th>Items</th>
+              <th>Total</th>
+              <th>Payment</th>
+              <th>Sold By</th>
+              <th>Date</th>
+              <th>Actions</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>#INV-2201</strong></td>
+              <td>Khalid Hassan</td>
+              <td>iPhone case + Screen guard</td>
+              <td>BD 15.500</td>
+              <td><span class="badge badge-paid">Paid</span></td>
+              <td>Ahmed</td>
+              <td>13 Jun 2026</td>
+              <td>
+                <button class="action-btn">View</button>
+                <button class="action-btn">Print</button>
+              </td>
+            </tr>
+            <tr>
+              <td><strong>#INV-2200</strong></td>
+              <td>Fatima Ali</td>
+              <td>Samsung S24 + Case</td>
+              <td>BD 335.000</td>
+              <td><span class="badge badge-paid">Paid</span></td>
+              <td>Mohammed</td>
+              <td>13 Jun 2026</td>
+              <td>
+                <button class="action-btn">View</button>
+                <button class="action-btn">Print</button>
+              </td>
+            </tr>
+            <tr>
+              <td><strong>#INV-2199</strong></td>
+              <td>Omar Yusuf</td>
+              <td>Fast charger</td>
+              <td>BD 8.500</td>
+              <td><span class="badge badge-unpaid">Unpaid</span></td>
+              <td>Ali</td>
+              <td>13 Jun 2026</td>
+              <td>
+                <button class="action-btn">View</button>
+                <button class="action-btn">Print</button>
+              </td>
+            </tr>
+            <tr>
+              <td><strong>#INV-2198</strong></td>
+              <td>Sara Ahmed</td>
+              <td>Repair service fee</td>
+              <td>BD 25.000</td>
+              <td><span class="badge badge-paid">Paid</span></td>
+              <td>Ahmed</td>
+              <td>12 Jun 2026</td>
+              <td>
+                <button class="action-btn">View</button>
+                <button class="action-btn">Print</button>
+              </td>
+            </tr>
+            <tr>
+              <td><strong>#INV-2197</strong></td>
+              <td>Hamad Saleh</td>
+              <td>Earphones + Cable</td>
+              <td>BD 12.000</td>
+              <td><span class="badge badge-paid">Paid</span></td>
+              <td>Mohammed</td>
+              <td>12 Jun 2026</td>
+              <td>
+                <button class="action-btn">View</button>
+                <button class="action-btn">Print</button>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+  </main>
+
+  <footer class="footer">© 2026 Anwar Al Bharain Phones. All rights reserved.</footer>
+
+</body>
+</html>
